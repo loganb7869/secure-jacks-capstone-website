@@ -202,6 +202,15 @@ body {
     }
 }
 
+video {
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 12px;
+}
+
 /* Mobile/IOS envisioned soluton */
 @media (max-width: 768px) {
 
